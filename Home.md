@@ -1,1 +1,1 @@
-Welcome to the adpcm wiki!
+[Classes and IDs](https://github.com/pschatzmann/adpcm/wiki/Codecs-Overview)
