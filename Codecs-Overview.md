@@ -1,5 +1,3 @@
-# Codecs Overview
-
 Every codec has a decoder and an encoder. The classes are created with `ADPCMDecoderFactory::create(id)` and `ADPCMEncoderFactory::create(id)`, and both return `nullptr` for an unknown ID.
 
 Notes on channel counts and framing:
